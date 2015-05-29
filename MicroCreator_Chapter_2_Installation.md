@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Chapter 1: General Information](MicroCreator_Chapter_1_General_Information.md).
+The previous chapter is [Chapter 1: General Information](MicroCreator_Chapter_1_General_Information).
 
-The next chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage.md).
+The next chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage).
 
 # Introduction #
 
@@ -31,7 +31,7 @@ The download and installation of the program is rather simple:
 
 Currently, MicroCreator requires the following tools or libraries:
 
-### [MicroDetector](MicroDetector.md) ###
+### [MicroDetector](MicroDetector) ###
 
   * Most examples suppose microdetect is installed at the same directory level as microcreator
 
@@ -188,8 +188,8 @@ The tool outputs the last lines of the log file which shows MicroCreator generat
 
 # Index Navigation #
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Information Chapter 1: General Information](MicroCreator_Chapter_1_General_Information.md).
+The previous chapter is [Information Chapter 1: General Information](MicroCreator_Chapter_1_General_Information).
 
-The next chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage.md)].
+The next chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage)].

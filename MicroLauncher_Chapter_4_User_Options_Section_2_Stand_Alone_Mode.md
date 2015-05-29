@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options) of [MicroLauncher's Manual](MicroLauncher).
 
-The previous section is [Section 1: Kernel Mode](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode.md).
+The previous section is [Section 1: Kernel Mode](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode).
 
-The next section is [Section 3: Common Options](MicroLauncher_Chapter_4_User_Options_Section_3_Common_Options.md).
+The next section is [Section 3: Common Options](MicroLauncher_Chapter_4_User_Options_Section_3_Common_Options).
 
 # Introduction #
 
@@ -77,8 +77,8 @@ Since a stand-alone application is independent from MicroLauncher, there are les
 
 # Index Navigation #
 
-This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options) of [MicroLauncher's Manual](MicroLauncher).
 
-The previous section is [Section 1: Kernel Mode](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode.md).
+The previous section is [Section 1: Kernel Mode](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode).
 
-The next section is [Section 3: Common Options](MicroLauncher_Chapter_4_User_Options_Section_3_Common_Options.md).
+The next section is [Section 3: Common Options](MicroLauncher_Chapter_4_User_Options_Section_3_Common_Options).

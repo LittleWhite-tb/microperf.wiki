@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 5: Error Messages](MicroLauncher_Chapter_5_Error_Messages.md).
+The previous chapter is [Chapter 5: Error Messages](MicroLauncher_Chapter_5_Error_Messages).
 
-The next chapter is [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_Internals.md).
+The next chapter is [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_Internals).
 
 # Introduction #
 
@@ -63,8 +63,8 @@ In conclusion, the current chapter is a summary of comments and ways Microlaunch
 
 # Index Navigation #
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 5: Error Messages](MicroLauncher_Chapter_5_Error_Messages.md).
+The previous chapter is [Chapter 5: Error Messages](MicroLauncher_Chapter_5_Error_Messages).
 
-The next chapter is [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_Internals.md).
+The next chapter is [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_Internals).

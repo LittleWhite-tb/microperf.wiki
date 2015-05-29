@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages.md).
+The previous chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages).
 
-The next chapter is [Chapter 7: MicroCreator's Internals](MicroCreator_Chapter_7_Internals.md).
+The next chapter is [Chapter 7: MicroCreator's Internals](MicroCreator_Chapter_7_Internals).
 
 # Plugin System #
 
@@ -117,7 +117,7 @@ The input file starts with the definition of a [MicroCreator\_Chapter\_4: Input 
  <description>	
 ```
 
-The first kernel is then defined.  It contains a single addpd instruction with the source registers and destination registers defined as Xmm registers.  The minimal and maximal values allow MicroCreator to use different registers during the unrolling process.  The [unrolling node page](MicroCreator_Chapter_4_Input_Specification_Unrolling.md) provides more information.
+The first kernel is then defined.  It contains a single addpd instruction with the source registers and destination registers defined as Xmm registers.  The minimal and maximal values allow MicroCreator to use different registers during the unrolling process.  The [unrolling node page](MicroCreator_Chapter_4_Input_Specification_Unrolling) provides more information.
 
 ```
     <kernel>
@@ -560,8 +560,8 @@ extern "C" void pluginInit (Driver *driver, const Description *desc)
 
 # Index Navigation #
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages.md).
+The previous chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages).
 
-The next chapter is [Chapter 7: MicroCreator's Internals](MicroCreator_Chapter_7_Internals.md).
+The next chapter is [Chapter 7: MicroCreator's Internals](MicroCreator_Chapter_7_Internals).

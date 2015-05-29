@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
-The previous section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms.md).
+The previous section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms).
 
-The next section is [Section 4: Code Generation](MicroCreator_Chapter_7_Internals_Section_4_Code_Generation.md).
+The next section is [Section 4: Code Generation](MicroCreator_Chapter_7_Internals_Section_4_Code_Generation).
 
 # Introduction #
 
@@ -48,8 +48,8 @@ There is currently a single future work regarding plugins. This regards allowing
 
 # Index Navigation #
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
-The previous section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms.md).
+The previous section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms).
 
-The next section is [Section 4: Code Generation](MicroCreator_Chapter_7_Internals_Section_4_Code_Generation.md).
+The next section is [Section 4: Code Generation](MicroCreator_Chapter_7_Internals_Section_4_Code_Generation).

@@ -1,6 +1,6 @@
 ### Index Navigation ###
 
-This page is of the [MicroCreator Manual](MicroCreator.md) and, more specifically, [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification.md).
+This page is of the [MicroCreator Manual](MicroCreator) and, more specifically, [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification).
 
 # Introduction #
 
@@ -38,7 +38,7 @@ The rest of the page uses the same example to show the full process of unrolling
 
 # Basics #
 
-MicroCreator unrolls [kernels](MicroCreator_Chapter_4_Input_Specification#Kernel.md), nodes representing basic blocks. MicroCreator can unroll any kernel, whether it represents a loop or not. The outcome is exactly the same, which is not the case for generic compilers.
+MicroCreator unrolls [kernels](MicroCreator_Chapter_4_Input_Specification#Kernel), nodes representing basic blocks. MicroCreator can unroll any kernel, whether it represents a loop or not. The outcome is exactly the same, which is not the case for generic compilers.
 
 Without unrolling, the generated code is:
 ```
@@ -157,4 +157,4 @@ The increment or decrement of each induction variable must be multiplied by the 
 
 # Index Navigation #
 
-This page is of the [MicroCreator Manual](MicroCreator.md) and, more specifically, [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification.md)
+This page is of the [MicroCreator Manual](MicroCreator) and, more specifically, [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification)

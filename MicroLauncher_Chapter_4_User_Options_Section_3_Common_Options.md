@@ -1,8 +1,8 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options) of [MicroLauncher's Manual](MicroLauncher).
 
-The previous section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode.md).
+The previous section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode).
 
 There is no next section.
 
@@ -99,8 +99,8 @@ The user might wish to obtain the metric output of each process in order to chec
 
 # Index Navigation #
 
-This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options) of [MicroLauncher's Manual](MicroLauncher).
 
-The previous section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode.md).
+The previous section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode).
 
 There is no next section.

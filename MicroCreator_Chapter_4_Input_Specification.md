@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage.md).
+The previous chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage).
 
-The next chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages.md).
+The next chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages).
 
 # General Navigation #
 
@@ -16,95 +16,95 @@ The page specifies the input file format and the existing options for each eleme
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Description.md'>Description</a></td>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Benchmark_amount.md'>Benchmark_amount</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Description'>Description</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Benchmark_amount'>Benchmark_amount</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Kernel.md'>Kernel</a></td>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Branch_Information.md'>Branch_Information</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Kernel'>Kernel</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Branch_Information'>Branch_Information</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Kernel.md'>Kernel</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Kernel'>Kernel</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Induction.md'>Induction</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Induction'>Induction</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Insert_Code.md'>Insert_Code</a></td>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Instruction.md'>Instruction</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Insert_Code'>Insert_Code</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Instruction'>Instruction</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#File.md'>File</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#File'>File</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Instruction.md'>Instruction</a></td>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Choose_Operation_After_Unroll.md'>Choose_Operation_After_Unroll</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Instruction'>Instruction</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Choose_Operation_After_Unroll'>Choose_Operation_After_Unroll</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Choose_Operation_Before_Unroll.md'>Choose_Operation_Before_Unroll</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Choose_Operation_Before_Unroll'>Choose_Operation_Before_Unroll</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Immediate.md'>Immediate</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Immediate'>Immediate</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Immediate_After_Unroll.md'>Immediate_After_Unroll</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Immediate_After_Unroll'>Immediate_After_Unroll</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Immediate_Before_Unroll.md'>Immediate_Before_Unroll</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Immediate_Before_Unroll'>Immediate_Before_Unroll</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Indirect_Memory.md'>Indirect_Memory</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Indirect_Memory'>Indirect_Memory</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Memory.md'>Memory</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Memory'>Memory</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Operation.md'>Operation</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Operation'>Operation</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Register.md'>Register</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Register'>Register</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Repetition.md'>Repetition</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Repetition'>Repetition</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Swap_After_Unroll.md'>Swap_After_Unroll</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Swap_After_Unroll'>Swap_After_Unroll</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Swap_Before_Unroll.md'>Swap_Before_Unroll</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Swap_Before_Unroll'>Swap_Before_Unroll</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Loop_Info.md'>Loop_Info</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Loop_Info'>Loop_Info</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Randomize.md'>Randomize</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Randomize'>Randomize</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Unrolling.md'>Unrolling</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Unrolling'>Unrolling</a></td>
 </tr>
 
 <tr>
-<td><a href='MicroCreator_Chapter_4_Input_Specification#Verbose.md'>Verbose</a></td>
+<td><a href='MicroCreator_Chapter_4_Input_Specification#Verbose'>Verbose</a></td>
 </tr>
 
 
@@ -112,37 +112,37 @@ The page specifies the input file format and the existing options for each eleme
 
 # Description Node #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
-The description node is the root node of the input containing no special options.  The purpose of the description node is to contain the rest of the  nodes: [kernels](MicroCreator_Chapter_4_Input_Specification#Kernel.md), [code insertions](MicroCreator_Chapter_4_Input_Specification#Insert_code.md), etc.
+The description node is the root node of the input containing no special options.  The purpose of the description node is to contain the rest of the  nodes: [kernels](MicroCreator_Chapter_4_Input_Specification#Kernel), [code insertions](MicroCreator_Chapter_4_Input_Specification#Insert_code), etc.
 
 # Kernel #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The kernel node is one of the most important nodes since it allows the definition of which instructions are going to be generated, how to handle unrolling, etc.  The compiler community defines a basic block as a series of instructions with one instruction flow entry and a single instruction flow exit.
 
 # Instruction #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Instruction is the basic node to define an instruction in assembly form.  It should contain the name of the operation and its operands.  There are also a few nodes, such as choose\_operation\_before\_unroll, which help define how to generate or modify the instruction generation process via various MicroCreator passes.
 
 # Choose Operation Before Unroll #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
-The node is contained in a [Instruction](MicroCreator_Chapter_4_Input_Specification#Instruction.md) node.  The default behavior if the instruction node contains multiple operation nodes is to perform the choice before the unrolling.
+The node is contained in a [Instruction](MicroCreator_Chapter_4_Input_Specification#Instruction) node.  The default behavior if the instruction node contains multiple operation nodes is to perform the choice before the unrolling.
 
 # Choose Operation After Unroll #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 When the user inserts the choose\_operation\_after\_unroll node in the instruction, and having defined multiple operation nodes, the choice of which operation to use is performed after the unrolling.
 
 # Immediate #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 An immediate operand defines any numerical value such as one, five, or forty-two.  However, in certain cases, the user might require trying various values for the immediate value.  If the user wants to generate programs which each use one of the values one, two, three, four, five or six.  As a result, there are two variations of the operand: a single value or a range of values.
 
@@ -181,23 +181,23 @@ Generate every other value between 1 and 1024:
  </immediate>
 ```
 
-  * **Note** Errors regarding the use of options are available in [Chapter 5](MicroCreator_Chapter_5_Error_Messages.md).
+  * **Note** Errors regarding the use of options are available in [Chapter 5](MicroCreator_Chapter_5_Error_Messages).
 
 # Immediate Before Unroll #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The immediate\_before\_unroll modifies the moment where an immediate value is selected.  When the user provides a range of values, MicroCreator either generates the variations of values before the unrolling process or after.  The immediate\_before\_unroll performs the selection before.
 
 # Immediate After Unroll #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The immediate\_after\_unroll modifies the moment where an immediate value is selected.  When the user provides a range of values, MicroCreator either generates the variations of values before the unrolling process or after.  The immediate\_before\_unroll performs the selection after.
 
 # Indirect Memory #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 MicroCreator generates the following assembly code with an indirect memory operand:
 
@@ -237,14 +237,14 @@ The XML code used to generate the assembly example above is:
 ```
 
   * Remember:
-  * [R1](https://code.google.com/p/microperf/source/detail?r=1) and [r2](https://code.google.com/p/microperf/source/detail?r=2) are logical register names and are later transformed by the [detector tool](MicroDetector.md) into valid physical register names
+  * [R1](https://code.google.com/p/microperf/source/detail?r=1) and [r2](https://code.google.com/p/microperf/source/detail?r=2) are logical register names and are later transformed by the [detector tool](MicroDetector) into valid physical register names
   * A register node contains either a name or a phyName to define respectively a logical or a physical name
 
 # Memory #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
-As opposed to the [indirect\_memory operand](MicroCreator_Chapter_4_Input_Specification#indirect_memory.md), the operand is directly an address register with an offset such as:
+As opposed to the [indirect\_memory operand](MicroCreator_Chapter_4_Input_Specification#indirect_memory), the operand is directly an address register with an offset such as:
 
 ```
  0(%rdi)
@@ -252,7 +252,7 @@ As opposed to the [indirect\_memory operand](MicroCreator_Chapter_4_Input_Specif
 
 To create a memory operand, define:
 
-  * A [register operand](MicroCreator_Chapter_4_Input_Specification#indirect_memory.md)
+  * A [register operand](MicroCreator_Chapter_4_Input_Specification#indirect_memory)
 
   * An offset node with the integer value
 
@@ -269,7 +269,7 @@ The following XML code generates the operand 0(%rdi):
 
 # Operation #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The operation is generally the name of the intended instruction:
 
@@ -288,7 +288,7 @@ It is also possible to define multiple operations and generate programs with dif
 
 The previous instruction node generates one program with the instruction with an operation movss and another program with the instruction created with movsd.
 
-However, as the [unroll pass](MicroCreator_Chapter_4_Input_Specification_Unrolling.md) is a bit particular for MicroCreator, there is a before and after unrolling option.
+However, as the [unroll pass](MicroCreator_Chapter_4_Input_Specification_Unrolling) is a bit particular for MicroCreator, there is a before and after unrolling option.
 
 Before unrolling, each program either has movss or movsd for the operation of the instructions.  On the other hand, after unrolling, MicroCreator generates any combination of the two operations.
 
@@ -306,11 +306,11 @@ However, choosing after the unrolling adds two additional programs:
 
 # Register #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 A register is the base operand for an instruction since it represents a register in the assembly file.
 
-The options define whether it is a logical named register, defined later by the [MicroDetector tool](MicroDetector.md), or it is a physical named register.
+The options define whether it is a logical named register, defined later by the [MicroDetector tool](MicroDetector), or it is a physical named register.
 
 To define a logical name:
 
@@ -337,11 +337,11 @@ Additionally, sometimes the user might want to have different registers after un
  </register>
 ```
 
-Such a register definition generates registers %xmm0, %xmm1, . . ., and %xmm8 after unrolling.  Further information is given on the [unrolling page](MicroCreator_Chapter_4_Input_Specification_Unrolling.md).
+Such a register definition generates registers %xmm0, %xmm1, . . ., and %xmm8 after unrolling.  Further information is given on the [unrolling page](MicroCreator_Chapter_4_Input_Specification_Unrolling).
 
 # Repetition #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Sometimes, the user wants to have repetitions of a given instruction.  The node, included in an instruction, informs the tool of the minimum and maximum number of repetitions:
 
@@ -354,7 +354,7 @@ Sometimes, the user wants to have repetitions of a given instruction.  The node,
 
 # Swap Before Unroll #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Swapping operands generates two versions of the instruction.  There are two possibilities, swapping the operands before or after unrolling.
 
@@ -370,7 +370,7 @@ Using the swap\_before\_unroll node, MicroCreator swaps the operands before unro
 
 # Swap After Unroll #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Swapping operands generates two versions of the instruction.  There are two possibilities, swapping the operands before or after unrolling.
 
@@ -392,13 +392,13 @@ Using the swap\_after\_unroll node, MicroCreator swaps the operands after unroll
 
 # Insert Code #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 When inserting code directly, the insert\_code node is used.  There are two options: either the user inserts an instruction verbatim or from a particular file.
 
 ## Instruction ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 When inserting only one instruction, MicroCreator supports the instruction node:
 
@@ -412,7 +412,7 @@ Such an insert\_code generates the assembly instruction xor %xmm0, %xmm0.
 
 ## File ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The second variation copy-pastes code from a file directly into the generated code.  For instance:
 ```
@@ -429,7 +429,7 @@ The kernel would then copy paste the code from examples/prologue.s between the c
 
 # Randomize #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Using such a node randomizes the generation of the instruction scheduling.  The system generates every possible schedule of a kernel.  If the kernel contains an instruction A and an instruction B, the tool generates the following schedules:
 
@@ -439,7 +439,7 @@ Using such a node randomizes the generation of the instruction scheduling.  The 
 
 # Unrolling #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Unrolling allows to generate various versions of the kernel by generating multiple unroll factors.  The internal nodes are:
 
@@ -461,16 +461,16 @@ To inform the generator to create eight versions using an unroll factor of one t
 
 A progress of two would generate factors one, three, five, and seven.
 
-For further information, please refer to the [unrolling page](MicroCreator_Chapter_4_Input_Specification_Unrolling.md).
+For further information, please refer to the [unrolling page](MicroCreator_Chapter_4_Input_Specification_Unrolling).
 
 # Induction #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 An induction variable is a variable which is updated at each iteration of the loop.
 
 ## Comment ##
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The comment option allows the user to specify a comment to add in the assembly output.
 
@@ -492,7 +492,7 @@ creates:
 
 ## Stride ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The stride option allows the user to define the minimum and maximum stride for an induction variable.  If no stride is defined, the stride used is one.
 
@@ -507,13 +507,13 @@ To define different strides, the user can add two nodes: a minimum and a maximum
 
 ## Register ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
-The definition of register has already been defined [above](MicroCreator_Chapter_4_Input_Specification#register.md).  The induction variable uses the same definition as a generic register in an instruction.
+The definition of register has already been defined [above](MicroCreator_Chapter_4_Input_Specification#register).  The induction variable uses the same definition as a generic register in an instruction.
 
 ## Not Affected Unroll ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 When the unrolling passes chooses a factor, it updates the induction variable's increment or decrement value by the same factor.
 
@@ -533,7 +533,7 @@ The option renders the induction variable's update independent of the unrolling 
 
 ## Last Induction ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The last\_induction node defines which induction variable is the last induction variable to be updated.  It is useful when the result of the arithmetic operation involving the variable is used to decide whether to branch or not.
 
@@ -559,7 +559,7 @@ The XML code generates:
 
 ## Offset ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The offset of an induction variable determines by how much it should be updated in the case of unrolling.
 
@@ -595,19 +595,19 @@ MicroCreator generates:
 
 ## Increment ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Increment provides the value which is added or subtracted to the induction variable at each iteration.
 
 ## Linked ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Linked allows the system to be strided in the same way as the linked induction variable.  In certain cases, it is important to have two induction variables strided the same way.
 
 # Branch Information #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 When the kernel node is used to define a loop, it needs to contain the branch\_information node.  A branch\_information node should contain a label to define the loop label and test is the test instruction to be used:
 
@@ -622,23 +622,23 @@ It is the user's job to make sure the label is unused in the rest of the file.  
 
 # Loop Info #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The node is used to define information for the OpenMP loop structure.  It contains three possible sub-nodes:
 
-  * Induction: which represents the name of the [induction operand](MicroCreator_Chapter_4_Input_Specification#induction.md) of the loop
+  * Induction: which represents the name of the [induction operand](MicroCreator_Chapter_4_Input_Specification#induction) of the loop
 
-  * [count\_iteration](MicroCreator_Chapter_4_Input_Specification#count_iteration.md): which represents the count information for handling the loop
+  * [count\_iteration](MicroCreator_Chapter_4_Input_Specification#count_iteration): which represents the count information for handling the loop
 
-  * [omp\_option](MicroCreator_Chapter_4_Input_Specification#omp_option.md): which provides what OMP options the user requires
+  * [omp\_option](MicroCreator_Chapter_4_Input_Specification#omp_option): which provides what OMP options the user requires
 
 ## Count Iteration ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The count\_iteration node provides the information necessary for handling a loop in an OpenMP code.  It contains three possible sub-nodes:
 
-  * Induction: which represents the name of the [induction operand](MicroCreator_Chapter_4_Input_Specification#induction.md) of the loop
+  * Induction: which represents the name of the [induction operand](MicroCreator_Chapter_4_Input_Specification#induction) of the loop
 
   * Min: the initial value for the loop
 
@@ -660,7 +660,7 @@ generates:
 
 # Omp Option #
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The node provides the user options for the OMP pragma.  It currently contains three OpenMP possibilities private, shared, and first\_private.
 
@@ -680,7 +680,7 @@ generates:
 
 ## Benchmark Amount ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 The node defines the maximal number of benchmarks created by the tool:
 
@@ -690,9 +690,9 @@ The node defines the maximal number of benchmarks created by the tool:
 
 ## Hardware Detector ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
-The hardware detection is the link from the creation tool to the [detector](MicroDetector.md) tool.  The detector tool allows the register allocation system to go from virtual registers to physical registers.
+The hardware detection is the link from the creation tool to the [detector](MicroDetector) tool.  The detector tool allows the register allocation system to go from virtual registers to physical registers.
 
 The node takes two internal nodes:
 
@@ -711,7 +711,7 @@ An example is:
 
 ## Verbose ##
 
-  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation.md)
+  * [Return to the Description index table](MicroCreator_Chapter_4_Input_Specification#General_Navigation)
 
 Adding a verbose node into the description tool sets the system into a verbosis tool.  The difference between the normal silent mode and the verbosis mode is it creates an output file for each pass, giving extra information on what has happened.
 
@@ -719,8 +719,8 @@ Adding a verbose node into the description tool sets the system into a verbosis 
 
 # Index Navigation #
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage.md).
+The previous chapter is [Chapter 3: General Usage](MicroCreator_Chapter_3_General_Usage).
 
-The next chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages.md).
+The next chapter is [Chapter 5: Error Messages](MicroCreator_Chapter_5_Error_Messages).

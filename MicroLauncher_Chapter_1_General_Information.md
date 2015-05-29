@@ -1,14 +1,14 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
 There is no previous chapter.
 
-The next chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation.md).
+The next chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation).
 
 # Introduction #
 
-Timing programs, whether microbenchmark programs created by [Tools:MicroCreator MicroCreator](Microbenchmark.md) or stand-alone applications, is generally a complex process.  There are a lot of elements to handle and, when the user wants to time multicore executions, the risk of a mistake in the process augments.  Furthermore, timing for performance is not the only information users want to know; peak power usage or energy consumption are other interesting factors.  Considering Exascale machines contain millions of cores the interest in energy related metrics heightens.
+Timing programs, whether microbenchmark programs created by [Tools:MicroCreator MicroCreator](Microbenchmark) or stand-alone applications, is generally a complex process.  There are a lot of elements to handle and, when the user wants to time multicore executions, the risk of a mistake in the process augments.  Furthermore, timing for performance is not the only information users want to know; peak power usage or energy consumption are other interesting factors.  Considering Exascale machines contain millions of cores the interest in energy related metrics heightens.
 
 # Purpose #
 
@@ -28,8 +28,8 @@ MicroLauncher's a tool with approximately ten thousand lines of code.  However, 
 
 # Index Navigation #
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
 There is no previous chapter.
 
-The next chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation.md).
+The next chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation).

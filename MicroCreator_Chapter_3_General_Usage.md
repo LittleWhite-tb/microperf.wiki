@@ -1,16 +1,16 @@
 ### Index Navigation ###
 
-The following chapter is part of the [MicroCreator Manual](MicroCreator.md).
+The following chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation.md).
+The previous chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation).
 
-The next chapter is [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification.md).
+The next chapter is [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification).
 
 # Introduction #
 
 MicroCreator is a tool used to generate synthetic benchmarks. They are called _synthetic_ since they are hand-tailored and not extracted from real-world applications. The benchmarks are generated with slight changes in order to study the impact of the changes on performance, energy consumption, and other factors. The tool uses an XML-based input file and generates either assembly code or C code, depending on options in the XML file or the command-line options.
 
-As presented in [Chapter 1: General Information](MicroCreator_Chapter_1_General_Information.md), the use of the _golden version_ is supposed. The _golden version_ represents a stable state of the tool.
+As presented in [Chapter 1: General Information](MicroCreator_Chapter_1_General_Information), the use of the _golden version_ is supposed. The _golden version_ represents a stable state of the tool.
 
 MicroCreator creates, from XML files, assembly or C code, generating variations of a given code structure. The creation process is done using an internal pass system and a user can also define new passes or modify existing ones to further enhance the entire system. The philosophy of the tool is its ease for the end-user. The following chapter presents how the tool's functions and, via examples, what is the general behavior of the tool.
 
@@ -48,7 +48,7 @@ The current section presents a couple of examples from the example directory.
 
 ## Input Files ##
 
-There are a lot of example files in the example directory which are useful for seeing what the tool generates. The rest of the section shows a couple of examples in greater detail. However, more information can be found in [4\_Input\_Specification|Chapter 4: Input Specification](MicroCreator_Chapter.md)].
+There are a lot of example files in the example directory which are useful for seeing what the tool generates. The rest of the section shows a couple of examples in greater detail. However, more information can be found in [4\_Input\_Specification|Chapter 4: Input Specification](MicroCreator_Chapter)].
 
 ## Description\_MOVAPD\_St\_L\_LL\_LLL.Xml ##
 
@@ -111,11 +111,11 @@ The kernel is not yet closed since there still is additional information.
 
 ### Instruction ###
 
-The instruction in the kernel is a **movapd** instruction defined by the _operation_ node. Its operands are a memory and a register operand. Finally, there is a swap\_after\_unroll specifier to allow the tool to swap the operands after having performed the unroll pass. When using the swap\_after\_unroll specifier, the tool unrolls the kernel and for each instruction in the unrolled version, it creates two variants: the original order of operands and the swapped version.  Further information is given in [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification.md)].
+The instruction in the kernel is a **movapd** instruction defined by the _operation_ node. Its operands are a memory and a register operand. Finally, there is a swap\_after\_unroll specifier to allow the tool to swap the operands after having performed the unroll pass. When using the swap\_after\_unroll specifier, the tool unrolls the kernel and for each instruction in the unrolled version, it creates two variants: the original order of operands and the swapped version.  Further information is given in [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification)].
 
 #### Memory Operand ####
 
-The memory operand here contains a register name _r1_.  _r1_ is a logical name which is later updated to a physical x86 register during the register allocation pass.  The correspondence between logical names and physical names is defined by [MicroDetector](MicroDetector.md).
+The memory operand here contains a register name _r1_.  _r1_ is a logical name which is later updated to a physical x86 register during the register allocation pass.  The correspondence between logical names and physical names is defined by [MicroDetector](MicroDetector).
 
 The offset informs the operand of its base offset.
 
@@ -187,7 +187,7 @@ The first induction variable represents the target or source address:
     </induction>
 ```
 
-The register naming is also either logical or physical; in the current example, it is logical. The difference between increment and offset is whether the offset is used when handling unrolling of an instruction using the register or the increment is what is added at the end of the loop. In the example's case, the induction variable is not affected by the unroll. The increment will always be sixteen disregarding the unroll factor. [Chapter 4](MicroCreator_Chapter_4_Input_Specification#Induction_Node.md) provides further information about the options.
+The register naming is also either logical or physical; in the current example, it is logical. The difference between increment and offset is whether the offset is used when handling unrolling of an instruction using the register or the increment is what is added at the end of the loop. In the example's case, the induction variable is not affected by the unroll. The increment will always be sixteen disregarding the unroll factor. [Chapter 4](MicroCreator_Chapter_4_Input_Specification#Induction_Node) provides further information about the options.
 
 The second induction variable is simpler and the only notable difference is the use of a physical register:
 
@@ -260,16 +260,16 @@ And, finally, the hardware detector information:
 
   * Second, the _information\_file_ provides where the detector stores its output
 
-[The hardware detector section](MicroCreator_Chapter_4_Input_Specification#hardware_detector.md) explains in greater detail the hardware\_detector node.
+[The hardware detector section](MicroCreator_Chapter_4_Input_Specification#hardware_detector) explains in greater detail the hardware\_detector node.
 
 # Conclusion #
 
-The tool itself uses an xml file and certain command line options to define its behavior. It can create as many benchmarks as the user wishes. It is entirely linked and associated to the [launcher](MicroLauncher.md) and [detector](MicroDetector.md) tools.
+The tool itself uses an xml file and certain command line options to define its behavior. It can create as many benchmarks as the user wishes. It is entirely linked and associated to the [launcher](MicroLauncher) and [detector](MicroDetector) tools.
 
 # Index Navigation #
 
-The following chapter is part of the [MicroCreator Manual](MicroCreator.md).
+The following chapter is part of the [MicroCreator Manual](MicroCreator).
 
-The previous chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation.md).
+The previous chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation).
 
-The next chapter is [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification.md).
+The next chapter is [Chapter 4: Input Specification](MicroCreator_Chapter_4_Input_Specification).

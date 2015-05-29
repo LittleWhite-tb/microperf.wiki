@@ -1,16 +1,16 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks.md).
+The previous chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks).
 
 There is no next chapter.
 
 # Introduction #
 
-The last chapter of [MicroLauncher's manual](MicroLauncher.md) presents the tool's internals. It is destined for expert users or programmers who wish to modify or understand MicroLauncher's internals.
+The last chapter of [MicroLauncher's manual](MicroLauncher) presents the tool's internals. It is destined for expert users or programmers who wish to modify or understand MicroLauncher's internals.
 
-# [Section 1: General](MicroLauncher_Chapter_7_Internals_Section_1_General.md) #
+# [Section 1: General](MicroLauncher_Chapter_7_Internals_Section_1_General) #
 
 The first section of the last chapter presents the code base, the hierarchy of folders, coding conventions and other programming generalities regarding the tool. The purpose of the section is to give insight on code structure and algorithms used.
 
@@ -24,8 +24,8 @@ The chapter explained how MicroLauncher is coded and what can be done as a progr
 
 # Index Navigation #
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks.md).
+The previous chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks).
 
 There is no next chapter.

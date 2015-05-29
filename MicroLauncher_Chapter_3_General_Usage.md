@@ -1,14 +1,14 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation.md).
+The previous chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation).
 
-The next chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options.md).
+The next chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options).
 
 # Introduction #
 
-MicroLauncher is a tool to execute benchmark programs in a closed and stable environment.  Providing the user with more than forty options to fine-tune the experimental runs, the tool requires a manual presenting each possibility.  The current chapter presents the tool via the input files used, the output it generates and how it links to [MicroCreator](MicroCreator.md).  As presented in [MicroLauncher\_Chapter\_2: Installation and First Use Chapter 2], the manual assumes the user has installed the golden version of the tool.
+MicroLauncher is a tool to execute benchmark programs in a closed and stable environment.  Providing the user with more than forty options to fine-tune the experimental runs, the tool requires a manual presenting each possibility.  The current chapter presents the tool via the input files used, the output it generates and how it links to [MicroCreator](MicroCreator).  As presented in [MicroLauncher\_Chapter\_2: Installation and First Use Chapter 2], the manual assumes the user has installed the golden version of the tool.
 
 # Input and Output #
 
@@ -68,7 +68,7 @@ MicroLauncher uses metric libraries to provide feedback to the user.  By default
 
   * Iteration cost: MicroLauncher returns the metric from the Function cost but divides it by the iteration count, which is defined as the return of the evaluated function
 
-[Chapter 4](MicroLauncher_Chapter_4_User_Options#Metrics.md) explains the different metrics possible.
+[Chapter 4](MicroLauncher_Chapter_4_User_Options#Metrics) explains the different metrics possible.
 
 # Examples of Usage #
 
@@ -236,16 +236,16 @@ In the case of the stand-alone execution, MicroLauncher outputs the overhead of 
 
 # Linking with MicroCreator #
 
-MicroLauncher was originally destined to handle directly benchmark programs from the [MicroCreator tool](MicroCreator.md).  By default, MicroCreator now creates assembly files or C-code files.  The only requirement for MicroLauncher to provide meaningful results is for the benchmarks to return the number of iterations if the user wishes to have a metric based per iteration.  Though now the tool allows more possibilities than the original version, MicroLauncher continuously maintains MicroCreator generated programs.
+MicroLauncher was originally destined to handle directly benchmark programs from the [MicroCreator tool](MicroCreator).  By default, MicroCreator now creates assembly files or C-code files.  The only requirement for MicroLauncher to provide meaningful results is for the benchmarks to return the number of iterations if the user wishes to have a metric based per iteration.  Though now the tool allows more possibilities than the original version, MicroLauncher continuously maintains MicroCreator generated programs.
 
 # Conclusion #
 
-In conclusion, the chapter shows how to use MicroLauncher in the general case.  The various sections explain certain options but there are many various options explained in the next chapter with examples.  The important element to keep in mind is, MicroLauncher is a launcher but the user must understand a minimum how it calls a benchmark program and what it must return for a correct output by the tool.  [Chapter 6](MicroLauncher_Chapter_6_Tips_Tricks.md) provides a couple of tips and tricks to stabilize the user's results.
+In conclusion, the chapter shows how to use MicroLauncher in the general case.  The various sections explain certain options but there are many various options explained in the next chapter with examples.  The important element to keep in mind is, MicroLauncher is a launcher but the user must understand a minimum how it calls a benchmark program and what it must return for a correct output by the tool.  [Chapter 6](MicroLauncher_Chapter_6_Tips_Tricks) provides a couple of tips and tricks to stabilize the user's results.
 
 # Index Navigation #
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation.md).
+The previous chapter is [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation).
 
-The next chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options.md).
+The next chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options).

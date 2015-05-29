@@ -1,8 +1,8 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
-The previous section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System.md).
+The previous section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System).
 
 There is no next section.
 
@@ -46,12 +46,12 @@ Finally, the return of the function is generated and provides the number of iter
 
 # Conclusion #
 
-MicroCreator supports three types of code generation. The assembly creation is generally coupled with the use of [MicroLauncher](MicroLauncher.md). The C-code is used when integrating the programs into existing applications. Finally, the OpenMP variation is used to test OpenMP constructs and the impact of code variations.
+MicroCreator supports three types of code generation. The assembly creation is generally coupled with the use of [MicroLauncher](MicroLauncher). The C-code is used when integrating the programs into existing applications. Finally, the OpenMP variation is used to test OpenMP constructs and the impact of code variations.
 
 # Index Navigation #
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
-The previous section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System.md).
+The previous section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System).
 
 There is no next section.

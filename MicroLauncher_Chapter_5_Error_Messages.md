@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options.md).
+The previous chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options).
 
-The next chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks.md).
+The next chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks).
 
 # Introduction #
 
@@ -94,8 +94,8 @@ If ever, during the use of the tool, the reader finds an obscure unexplained err
 
 # Index Navigation #
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options.md).
+The previous chapter is [Chapter 4: User Options](MicroLauncher_Chapter_4_User_Options).
 
-The next chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks.md).
+The next chapter is [Chapter 6: Tips and Tricks](MicroLauncher_Chapter_6_Tips_Tricks).

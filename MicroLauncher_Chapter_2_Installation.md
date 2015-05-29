@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 1: General Information](MicroLauncher_Chapter_1_General_Information.md).
+The previous chapter is [Chapter 1: General Information](MicroLauncher_Chapter_1_General_Information).
 
-The next chapter is [Chapter 3: General Usage](MicroLauncher_Chapter_3_General_Usage.md).
+The next chapter is [Chapter 3: General Usage](MicroLauncher_Chapter_3_General_Usage).
 
 # Download, Installation, First Uses #
 
@@ -183,8 +183,8 @@ MicroLauncher handles the allocation of arrays for kernels.  By default, it allo
 
 # Index Navigation #
 
-This chapter is part of the [MicroLauncher Manual](MicroLauncher.md).
+This chapter is part of the [MicroLauncher Manual](MicroLauncher).
 
-The previous chapter is [Chapter 1: General Information](MicroLauncher_Chapter_1_General_Information.md).
+The previous chapter is [Chapter 1: General Information](MicroLauncher_Chapter_1_General_Information).
 
-The next chapter is [Chapter 3: General Usage](MicroLauncher_Chapter_3_General_Usage.md).
+The next chapter is [Chapter 3: General Usage](MicroLauncher_Chapter_3_General_Usage).

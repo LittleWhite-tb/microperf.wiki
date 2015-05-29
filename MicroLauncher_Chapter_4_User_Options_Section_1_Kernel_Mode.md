@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options) of [MicroLauncher's Manual](MicroLauncher).
 
 There is no previous section.
 
-The next section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode.md).
+The next section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode).
 
 # Introduction #
 
@@ -87,7 +87,7 @@ There are two solutions to define the size of the allocated vectors.  The first 
 ```
  <startVector value="1000" />
 ```
-The previous example creates five arrays.  Each array has a thousand elements.  An element can be a float, a double, or anything the user defines using the [data size option](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode#Data_Size.md).
+The previous example creates five arrays.  Each array has a thousand elements.  An element can be a float, a double, or anything the user defines using the [data size option](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode#Data_Size).
 
 #### End Vector ####
 
@@ -206,7 +206,7 @@ The vector size is by default 2,500,000, the execution, with such an option, all
 
 # Allocation Library #
 
-The current section presents the allocation library.  In kernel mode, MicroLauncher allocates arrays for the microbenchmark.  The user may redefine the allocation process.  By default, the allocation aligns the arrays on a page.  As with the [evaluation library](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode#Evaluation_Library.md), the user may redefine the allocation function via the command-line option alloclib.  The option takes a dynamic library containing a certain number of functions:
+The current section presents the allocation library.  In kernel mode, MicroLauncher allocates arrays for the microbenchmark.  The user may redefine the allocation process.  By default, the allocation aligns the arrays on a page.  As with the [evaluation library](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode#Evaluation_Library), the user may redefine the allocation function via the command-line option alloclib.  The option takes a dynamic library containing a certain number of functions:
 
   * allocationInit: the function to initialize the library
 ```
@@ -242,7 +242,7 @@ As an example:
 
 # Evaluation Library #
 
-The evaluation library of MicroLauncher provides a metric when launching microbenchmark programs.  The user may redefine the evaluation library.  As for the [allocation library](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode#Allocation_Library.md), the command-line option evallib redefines the evaluation library.  The functions have predefined names the user must respect:
+The evaluation library of MicroLauncher provides a metric when launching microbenchmark programs.  The user may redefine the evaluation library.  As for the [allocation library](MicroLauncher_Chapter_4_User_Options_Section_1_Kernel_Mode#Allocation_Library), the command-line option evallib redefines the evaluation library.  The functions have predefined names the user must respect:
 
   * evaluationInit: initialize the evaluation library and returns a context for following function calls
 ```
@@ -291,7 +291,7 @@ Repetitions are a core element in MicroLauncher's methodology.  Calculating metr
      Provide (start - stop) to user
 ```
 
-The rest of the section provides more information about base repetitions.  [The common option section](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode#Repetitions.md) presents the other two: repetitions and metarepetitions.
+The rest of the section provides more information about base repetitions.  [The common option section](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode#Repetitions) presents the other two: repetitions and metarepetitions.
 
 ## Base Repetition ##
 
@@ -349,7 +349,7 @@ CPU pinning allows the choice of which core to execute MicroLauncher.
  <cpuPin value="5" />
 ```
 
-N.B.: the option is only valid if the option [nbprocess](MicroLauncher_Chapter_4_User_Options_Section_3_Common_Options#Number_of_Processes.md) is not used
+N.B.: the option is only valid if the option [nbprocess](MicroLauncher_Chapter_4_User_Options_Section_3_Common_Options#Number_of_Processes) is not used
 
 ## Base Name ##
 
@@ -521,8 +521,8 @@ To reduce the amount of logging, the option --logverbosity modifies the verbosit
 
 # Index Navigation #
 
-This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 4](MicroLauncher_Chapter_4_User_Options) of [MicroLauncher's Manual](MicroLauncher).
 
 There is no previous section.
 
-The next section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode.md).
+The next section is [Section 2: Stand-Alone Mode](MicroLauncher_Chapter_4_User_Options_Section_2_Stand_Alone_Mode).

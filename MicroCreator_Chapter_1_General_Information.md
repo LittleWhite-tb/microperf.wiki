@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
 There is no previous chapter.
 
-The next chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation.md).
+The next chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation).
 
 # Introduction #
 
@@ -33,8 +33,8 @@ There are many different memory issues addressed by the ''Memory Characterizatio
 
 # Index Navigation #
 
-This chapter is part of the [MicroCreator Manual](MicroCreator.md).
+This chapter is part of the [MicroCreator Manual](MicroCreator).
 
 There is no previous chapter.
 
-The next chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation.md).
+The next chapter is [Chapter 2: Installation and First Use](MicroCreator_Chapter_2_Installation).

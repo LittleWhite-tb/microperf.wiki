@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
 There is no previous section.
 
-The next section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms.md).
+The next section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms).
 
 # Introduction #
 
@@ -80,8 +80,8 @@ A Statement is the generic element that a Kernel contains. It is defined as the 
 
 # Index Navigation #
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
 There is no previous section.
 
-The next section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms.md).
+The next section is [Section 2: Pass Algorithms](MicroCreator_Chapter_7_Internals_Section_2_Pass_Algorithms).

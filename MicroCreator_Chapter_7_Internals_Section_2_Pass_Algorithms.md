@@ -1,10 +1,10 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
-The previous section is [Section 1: General](MicroCreator_Chapter_7_Internals_Section_1_General.md).
+The previous section is [Section 1: General](MicroCreator_Chapter_7_Internals_Section_1_General).
 
-The next section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System.md).
+The next section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System).
 
 # Introduction #
 
@@ -92,7 +92,7 @@ StrideSelection selects the stride for induction variables having multiple reque
 
 ## PassUnroll ##
 
-PassUnroll is the unrolling pass which is the central pass for MicroCreator. A lot of studies rely on testing the effect of unrolling and analyze its benefits or performance degradation. In the case of MicroCreator, the pass is important to provide the users with great flexibility. The [unrolling page](MicroCreator_Chapter_4_Input_Specification_Unrolling.md) provides a full explanation of how unrolling effects the kernel.
+PassUnroll is the unrolling pass which is the central pass for MicroCreator. A lot of studies rely on testing the effect of unrolling and analyze its benefits or performance degradation. In the case of MicroCreator, the pass is important to provide the users with great flexibility. The [unrolling page](MicroCreator_Chapter_4_Input_Specification_Unrolling) provides a full explanation of how unrolling effects the kernel.
 
 ## InductionInsertion ##
 
@@ -100,7 +100,7 @@ The InductionInsertion pass inserts an instruction for each induction variable o
 
 ## RegisterAllocation ##
 
-MicroCreator defines register names as being virtual or physical. When a register name is physical, it means MicroCreator simply copies the register name into the generated instruction. When the name is virtual, MicroCreator must transform it into a physical register name. The association between names is provided by [MicroDetector](MicroDetector.md). RegisterAllocation is the pass performing the association.
+MicroCreator defines register names as being virtual or physical. When a register name is physical, it means MicroCreator simply copies the register name into the generated instruction. When the name is virtual, MicroCreator must transform it into a physical register name. The association between names is provided by [MicroDetector](MicroDetector). RegisterAllocation is the pass performing the association.
 
 ## OMPCode ##
 
@@ -110,7 +110,7 @@ When creating OpenMP code, there are certain code elements needing to be generat
 
 The CodeGeneration pass is one of the last passes and creates the generated benchmark program files. The algorithm is divided into five steps that each generate:
 
-**The [prologue](MicroCreator_Chapter_4_Input_Specification#prologue.md) if one is provided**
+**The [prologue](MicroCreator_Chapter_4_Input_Specification#prologue) if one is provided**
 
 **The label, if provided**
 
@@ -118,7 +118,7 @@ The CodeGeneration pass is one of the last passes and creates the generated benc
 
 **The jump, if provided**
 
-**The [epilogue](MicroCreator_Chapter_4_Input_Specification#epilogue.md) if one is provided**
+**The [epilogue](MicroCreator_Chapter_4_Input_Specification#epilogue) if one is provided**
 
 The generation process goes through each statement and calls the getString function. The only distinction performed during the algorithm is whether the tool is used to generate assembly code or C-code. If it is C-code, the instructions are embedded into asm directives such as:
 
@@ -133,8 +133,8 @@ In assembly form, MicroCreator only generates:
 
 # Index Navigation #
 
-This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals.md) in the [MicroCreator Manual](MicroCreator.md).
+This section is part of [Chapter 7](MicroCreator_Chapter_7_Internals) in the [MicroCreator Manual](MicroCreator).
 
-The previous section is [Section 1: General](MicroCreator_Chapter_7_Internals_Section_1_General.md).
+The previous section is [Section 1: General](MicroCreator_Chapter_7_Internals_Section_1_General).
 
-The next section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System.md).
+The next section is [Section 3: Plugin System](MicroCreator_Chapter_7_Internals_Section_3_Plugin_System).

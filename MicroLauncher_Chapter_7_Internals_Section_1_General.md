@@ -1,6 +1,6 @@
 ### Index Navigation ###
 
-This section is part of [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_MicroLauncher_Internals.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_MicroLauncher_Internals) of [MicroLauncher's Manual](MicroLauncher).
 
 There is no previous section.
 
@@ -65,7 +65,7 @@ MicroLauncher is a tool using dynamic libraries to handle two different key comp
 
 # Index Navigation #
 
-This section is part of [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_MicroLauncher_Internals.md) of [MicroLauncher's Manual](MicroLauncher.md).
+This section is part of [Chapter 7: MicroLauncher's Internals](MicroLauncher_Chapter_7_MicroLauncher_Internals) of [MicroLauncher's Manual](MicroLauncher).
 
 There is no previous section.
 

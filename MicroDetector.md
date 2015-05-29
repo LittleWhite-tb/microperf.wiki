@@ -2,4 +2,4 @@ The Benchmark detection tool is used to provide necessary information to both th
 
 There is no real need to use MicroDetector alone. It is an auxiliary tool to MicroLauncher and MicroCreator.
 
-To install the tool, refer to [the MicroCreator page](MicroCreator_Chapter_2_Installation#Dependencies.md).
+To install the tool, refer to [the MicroCreator page](MicroCreator_Chapter_2_Installation#Dependencies).
