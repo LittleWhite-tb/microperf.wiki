@@ -38,7 +38,7 @@ The rest of the page uses the same example to show the full process of unrolling
 
 # Basics #
 
-MicroCreator unrolls [kernels](MicroCreator_Chapter_4_Input_Specification#Kernel), nodes representing basic blocks. MicroCreator can unroll any kernel, whether it represents a loop or not. The outcome is exactly the same, which is not the case for generic compilers.
+MicroCreator unrolls [kernels](MicroCreator_Chapter_4_Input_Specification#kernel), nodes representing basic blocks. MicroCreator can unroll any kernel, whether it represents a loop or not. The outcome is exactly the same, which is not the case for generic compilers.
 
 Without unrolling, the generated code is:
 ```
@@ -54,14 +54,14 @@ The first step when unrolling a kernel is to repeat the kernel's instructions. T
 
 # Register Names #
 
-In the example, the registers Xmm are defined as having a minimum and maximum value used for modifying the registers for the unrolling. If a register contains a minimal and maximum value, each copied iteration retrieves a different index. Therefore, instead of only having the xmm0 and [r0](https://code.google.com/p/microperf/source/detail?r=0) registers, MicroCreator generates:
+In the example, the registers Xmm are defined as having a minimum and maximum value used for modifying the registers for the unrolling. If a register contains a minimal and maximum value, each copied iteration retrieves a different index. Therefore, instead of only having the xmm0 and [r0] registers, MicroCreator generates:
 ```
  movaps %xmm0, 0(r0)
  movaps %xmm1, 0(r0)
  movaps %xmm2, 0(r0)
 ```
 
-MicroCreator can produce the same numbering system for virtual names. If the register node for [r0](https://code.google.com/p/microperf/source/detail?r=0) was instead:
+MicroCreator can produce the same numbering system for virtual names. If the register node for [r0] was instead:
 ```
      <memory>
        <register>
@@ -102,7 +102,7 @@ The register numbering system is done to reduce the register pressure during the
 
 # Offsets #
 
-When unrolling, it is important to modify the offsets of the memory operations. Unrolling does not change the semantics of the program, it simply expands the code base and reduces loop control code. Therefore, between a loop containing a load from [r0](https://code.google.com/p/microperf/source/detail?r=0) to xmm0 and an incrementation of sixteen:
+When unrolling, it is important to modify the offsets of the memory operations. Unrolling does not change the semantics of the program, it simply expands the code base and reduces loop control code. Therefore, between a loop containing a load from [r0] to xmm0 and an incrementation of sixteen:
 ```
  movaps %xmm0, 0(r0)
  add r0, 16

@@ -15,11 +15,13 @@ The download and installation of the program is rather simple:
   * Download the source via Git
     * The Google Code Source contains the current development state of the tool
 
-> XXX
+> git clone https://github.com/LittleWhite-tb/microperf.git
 
+<!---
   * Download the "golden release", the stable version
 
 > XXX
+--->
 
 ## Installation ##
 
