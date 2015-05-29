@@ -9,6 +9,7 @@
     [Chapter 6: The Plugin System](MicroCreator_Chapter_6_The_Plugin_System)
     [Chapter 7: MicroCreator's Internals](MicroCreator_Chapter_7_Internals)
 * [MicroLauncher](MicroLauncher)
+
     [Chapter 1: General Information](MicroLauncher_Chapter_1_General_Information)
     [Chapter 2: Installation and First Use](MicroLauncher_Chapter_2_Installation)
     [Chapter 3: General Usage](MicroLauncher_Chapter_3_General_Usage)
