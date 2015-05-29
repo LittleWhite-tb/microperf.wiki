@@ -15,15 +15,17 @@ This chapter presents how to download, install, and first use MicroCreator. The 
 The download and installation of the program is rather simple:
 
   * Download via GIT: the source can be downloaded via git
-    * The Google Code repository contains the current development state of the tool:
+    * The GitHub repository contains the current development state of the tool:
 
-> git clone https://code.google.com/p/microperf/
+> git clone https://github.com/LittleWhite-tb/microperf.git
 
+<!---
 **Another solution is a downloadable version of the ''golden version'':**
 
 > XXX
 
 **Note:** it is recommended to use the golden version since it is considered stable. The rest of this page supposes the use of the stable version.
+--->
 
 # Installation #
 
